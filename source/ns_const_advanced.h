@@ -4,14 +4,14 @@
 
 #ifdef NS_3_2
 
-#define OFFSET_WIN_RESOURCES		1820	//454 * 4
-#define OFFSET_LIN_RESOURCES		1840	//459 * 4
+#define OFFSET_WIN_RESOURCES		1816	//454 * 4
+#define OFFSET_LIN_RESOURCES		1836	//459 * 4
 
-#define OFFSET_WIN_WEAPDMG		416	//102 * 4
-#define OFFSET_LIN_WEAPDMG		432	//106 * 4
+#define OFFSET_WIN_WEAPDMG		408	//102 * 4
+#define OFFSET_LIN_WEAPDMG		424	//106 * 4
 
-#define OFFSET_WIN_WEAPRANGE		412	//101 * 4
-#define OFFSET_LIN_WEAPRANGE		428	//105 * 4
+#define OFFSET_WIN_WEAPRANGE		404	//101 * 4
+#define OFFSET_LIN_WEAPRANGE		420	//105 * 4
 
 #define OFFSET_WIN_WEAPCLIP		364	//91 * 4
 #define OFFSET_LIN_WEAPCLIP		380	//95 * 4
@@ -64,11 +64,11 @@
 #define OFFSET_WIN_WEAPON_RELOAD_TIME	504	// 126 * 4	--->>> this offset is needed to check if player is reloading right now or now (allowed to fire his weapon)
 #define OFFSET_LIN_WEAPON_RELOAD_TIME	524	// (126+5) * 4	--->>> linux offset
 
-#define OFFSET_WIN_UNCLOAKTIME		1800	// 449 * 4	--->>> this offset sets the time when alien started uncloak (-1.0 when cloaked)
-#define OFFSET_LIN_UNCLOAKTIME		1820	// (449+5) * 4	--->>> defines the difference between win32 to linux
+#define OFFSET_WIN_UNCLOAKTIME		1796	// 449 * 4	--->>> this offset sets the time when alien started uncloak (-1.0 when cloaked)
+#define OFFSET_LIN_UNCLOAKTIME		1816	// (449+5) * 4	--->>> defines the difference between win32 to linux
 
-#define OFFSET_WIN_CLOAK		1804	// 450 * 4	--->>> this offset is needed to check if player is "cloaked" / "cloak fade in/out" right now or not (int = cloaked or not // float = sequence of cloak fade in/out)
-#define OFFSET_LIN_CLOAK		1824	// (450+5) * 4	--->>> defines the difference between win32 to linux
+#define OFFSET_WIN_CLOAK		1800	// 450 * 4	--->>> this offset is needed to check if player is "cloaked" / "cloak fade in/out" right now or not (int = cloaked or not // float = sequence of cloak fade in/out)
+#define OFFSET_LIN_CLOAK		1820	// (450+5) * 4	--->>> defines the difference between win32 to linux
 
 #define OFFSET_WIN_OLD_CLASS		6260	// 1565 * 4	--->>> this offset is needed to set players old class for gestate emulation
 #define OFFSET_LIN_OLD_CLASS		6280	// (1565+5) * 4 --->>> linux offset
